@@ -1,0 +1,6 @@
+@Liga_de_baloncesto_HostAddress = http://localhost:5134
+
+GET {{Liga_de_baloncesto_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
